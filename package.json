@@ -38,7 +38,7 @@
     "react-resizable-panels": "^4.14.6",
     "react-zoom-pan-pinch": "^4.2.0",
     "sonner": "^2.0.7",
-    "typescript": "~6.0.3",
+    "typescript": "~7.1.2",
     "zod": "^4.4.3"
   },
   "devDependencies": {
